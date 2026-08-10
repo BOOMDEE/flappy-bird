@@ -1,5 +1,5 @@
 
-> 在 [https://y1njiaqi.github.io/flappy-bird/](https://y1njiaqi.github.io/flappy-bird/) 打开此页面
+> 在 [https://boomdee.github.io/flappy-bird/](https://boomdee.github.io/flappy-bird/) 打开此页面
 
 ## 用作扩展
 
